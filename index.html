@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Dragón Negro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>🐉 El Dragón Negro</h1>
+
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="login.php">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="inicio">
+        <h2>Bienvenidos</h2>
+
+        <p>
+            Bienvenido a El Dragón Negro, un restaurante especializado
+            en comida china preparada al momento con ingredientes de calidad.
+        </p>
+
+        <button onclick="mostrarPromo()">Ver Promoción</button>
+
+        <br><br>
+
+        <a href="login.php">
+            <button>Acceso al Sistema</button>
+        </a>
+    </section>
+
+    <section id="menu">
+        <h2>Nuestro Menú</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="Arroz chino">
+                <h3>Arroz Especial</h3>
+                <p>Arroz frito con vegetales y proteína a elección.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80" alt="Dumplings">
+                <h3>Dumplings</h3>
+                <p>Dumplings rellenos de carne acompañados de salsa.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=800&q=80" alt="Pollo agridulce">
+                <h3>Pollo Agridulce</h3>
+                <p>Crujiente pollo bañado en salsa agridulce.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2>Galería</h2>
+
+        <div class="carrusel">
+            <div class="slides">
+                <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80">
+                <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=800&q=80">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80">
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+
+        <p>Para enviar pedidos o mensajes, inicia sesión en el sistema.</p>
+
+        <a href="login.php">
+            <button>Entrar al sistema</button>
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 El Dragón Negro</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
